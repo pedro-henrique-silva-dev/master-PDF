@@ -1,0 +1,66 @@
+.file-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.file-list__item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  transition: border-color var(--duration-fast) var(--ease);
+}
+
+.file-list__item:hover { border-color: var(--border-strong); }
+
+.file-list__icon { color: var(--text-tertiary); flex-shrink: 0; }
+
+.file-list__meta {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.file-list__name {
+  font-size: var(--text-sm);
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.file-list__size { font-size: var(--text-xs); }
+
+.file-list__actions { display: flex; gap: var(--space-1); }
+
+.file-list__actions button,
+.file-list__remove {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-sm);
+  color: var(--text-tertiary);
+  transition: background var(--duration-fast) var(--ease), color var(--duration-fast) var(--ease);
+}
+
+.file-list__actions button:hover:not(:disabled),
+.file-list__remove:hover {
+  background: var(--bg-sunken);
+  color: var(--text-primary);
+}
+
+.file-list__actions button:disabled { opacity: 0.3; cursor: default; }
+.file-list__remove:hover { color: var(--danger); }
+
+@media (max-width: 560px) {
+  .file-badge { display: none; }
+}

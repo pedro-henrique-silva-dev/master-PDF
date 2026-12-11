@@ -1,0 +1,49 @@
+.tool-page { padding-block: var(--space-7) var(--space-9); }
+
+.tool-page__back {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: var(--space-6);
+  transition: color var(--duration-fast) var(--ease);
+}
+.tool-page__back:hover { color: var(--accent); }
+
+.tool-page__header {
+  display: flex;
+  gap: var(--space-5);
+  align-items: flex-start;
+  margin-bottom: var(--space-8);
+  max-width: var(--content-narrow);
+  margin-inline: auto;
+}
+
+.tool-page__icon {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-radius: var(--radius-lg);
+}
+
+.tool-page__category {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 600;
+  margin-bottom: var(--space-1);
+}
+
+.tool-page__header h1 { font-size: var(--text-3xl); margin-bottom: var(--space-2); }
+.tool-page__header p:last-child { max-width: 52ch; }
+
+@media (max-width: 640px) {
+  .tool-page__header { gap: var(--space-3); }
+  .tool-page__icon { width: 44px; height: 44px; }
+  .tool-page__header h1 { font-size: var(--text-2xl); }
+}
