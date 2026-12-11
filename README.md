@@ -43,10 +43,6 @@ Arquivos selecionados e resultado pronto para download:
 
 ![Organizar PDF com miniaturas de páginas](docs/screenshots/tool-organize.png)
 
-### Responsividade
-
-![PDFMaster no mobile](docs/screenshots/home-mobile.png)
-
 ---
 
 ## Funcionalidades
